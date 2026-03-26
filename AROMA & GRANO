@@ -1,0 +1,253 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aroma & Grano</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F5E6CA;
+            color: #3E2723;
+        }
+
+        header {
+            background-color: #4E342E;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .menu {
+            background-color: #FF8F00;
+        }
+
+        .menu ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            padding: 12px;
+        }
+
+        .menu ul li {
+            margin: 0 15px;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+        }
+
+        .main {
+            flex: 3;
+            background: white;
+            padding: 20px;
+            margin-right: 20px;
+            border-radius: 10px;
+        }
+
+        .sidebar {
+            flex: 1;
+            background: #EFE3C8;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #4E342E;
+            border-bottom: 2px solid #FF8F00;
+        }
+
+        h3 {
+            color: #6D8B74;
+        }
+
+        .productos {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .producto {
+            background: #fff;
+            border-radius: 10px;
+            padding: 10px;
+            width: 30%;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            text-align: center;
+            transition: 0.3s;
+        }
+
+        .producto:hover {
+            transform: scale(1.05);
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .precio {
+            color: #FF8F00;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #4E342E;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .menu ul {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .producto {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header id="inicio">
+    <h1>AROMA & GRANO</h1>
+    <p>El rincón perfecto para despertar tus sentidos</p>
+</header>
+
+<nav class="menu">
+    <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#cafe">Nuestro Café</a></li>
+        <li><a href="#reposteria">Repostería</a></li>
+        <li><a href="#ubicacion">Ubicación</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+<div class="main">
+
+<!-- CAFÉ -->
+<section id="cafe">
+    <h2>Nuestro Café</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a" alt="Espresso">
+            <h3>Espresso</h3>
+            <p>Café intenso y concentrado con un aroma profundo.</p>
+            <p class="precio">$25 MXN</p>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348" alt="Cappuccino">
+            <h3>Cappuccino</h3>
+            <p>Perfecta mezcla de café, leche y espuma cremosa.</p>
+            <p class="precio">$40 MXN</p>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Latte">
+            <h3>Latte</h3>
+            <p>Suave, equilibrado y perfecto para cualquier momento.</p>
+            <p class="precio">$45 MXN</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- REPOSTERÍA -->
+<section id="reposteria">
+    <h2>Repostería</h2>
+
+    <div class="productos">
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c" alt="Pastel de chocolate">
+            <h3>Pastel de Chocolate</h3>
+            <p>Delicioso pastel esponjoso con cobertura de chocolate.</p>
+            <p class="precio">$45 MXN</p>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1603532648955-039310d9ed75" alt="Muffin">
+            <h3>Muffin de Arándanos</h3>
+            <p>Suave muffin con arándanos frescos.</p>
+            <p class="precio">$30 MXN</p>
+        </div>
+
+        <div class="producto">
+            <img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35" alt="Galletas">
+            <h3>Galletas Caseras</h3>
+            <p>Galletas con chispas de chocolate recién horneadas.</p>
+            <p class="precio">$25 MXN</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- UBICACIÓN -->
+<section id="ubicacion">
+    <h2>Ubicación</h2>
+    <p>
+        C. Jose Maria Morelos, Centro, 86400, Huimanguillo, Tab.
+    </p>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+    <h2>Contacto</h2>
+    <p>
+        Tel: 123-456-7890 <br>
+        Correo: contacto@aromaygrano.com
+    </p>
+</section>
+
+</div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+    <h3>Especialidades del Mes</h3>
+    <ul>
+        <li>Pastel de Chocolate</li>
+        <li>Muffin de Arándanos</li>
+        <li>Galletas Caseras</li>
+    </ul>
+
+    <h3>Horarios</h3>
+    <p>
+        Lun - Sáb: 7:00 AM - 9:00 PM <br>
+        Dom: 8:00 AM - 4:00 PM
+    </p>
+</aside>
+
+</div>
+
+<footer>
+    <p>© 2026 Aroma & Grano - Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
+```
